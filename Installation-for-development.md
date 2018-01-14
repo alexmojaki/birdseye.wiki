@@ -1,0 +1,1 @@
+Run `pip install -e .` in the root of the repo. This will install it using a symlink such that changes to the code immediately affect the installed library. In other words, you can edit a `.py` file, run a program using `birdseye`, and the results of your edit will be visible. This makes development and testing straightforward.
