@@ -1,1 +1,10 @@
-Welcome to the birdseye wiki! This is to help developers contribute.
+Welcome to the birdseye wiki! This is to help developers contribute. Here's how you can get started if you want to help:
+
+1. [Fork](https://github.com/alexmojaki/birdseye/wiki/Home/_edit#fork-destination-box) the repository, and clone your fork.
+2. [Install](https://github.com/alexmojaki/birdseye/wiki/Installation-for-development) birdseye from the root of the repo you just cloned. If you have one or more other projects that you're working on where birdseye might be useful for development and debugging, install birdseye into the interpreter (so the virtualenv if there is one) used for that project.
+3. Try using birdseye for a bit, ideally in a real debugging scenario. Get a feel for what using it is like. Note any bugs it has or features you'd like added. [Create an issue](https://github.com/alexmojaki/birdseye/issues/new) where appropriate or [ask questions on the gitter chatroom](https://gitter.im/python_birdseye/Lobby).
+4. Pick an issue that interests you and that you'd like to work on, either one that you created or an existing one. An issue with the [easy label](https://github.com/alexmojaki/birdseye/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) might be a good place to start.
+5. Read through the [source code overview](https://github.com/alexmojaki/birdseye/wiki/Source-code-overview) to get an idea of how it all works.
+6. [Run the tests](https://github.com/alexmojaki/birdseye/wiki/Testing) before making any changes just to verify that it all works on your computer.
+7. Dive in and start coding! I've tried to make the code readable and well documented. Don't hesitate to ask any questions on [gitter](https://gitter.im/python_birdseye/Lobby). If you installed correctly, you should find that changes you make to the code are reflected immediately when you run it.
+8. Once you're happy with your changes, [make a pull request](http://scholarslab.org/research-and-development/forking-fetching-pushing-pulling/).
