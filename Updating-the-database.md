@@ -1,1 +1,0 @@
-If you change the database schema or otherwise make existing data invalid and you want to start from scratch, simply run the `misc/clear_db.py` script. This is better than deleting the database file (assuming you're using SQLite) which can lead to strange behaviour if the birdseye server was running at the time.
